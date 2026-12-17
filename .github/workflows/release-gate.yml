@@ -67,6 +67,8 @@ jobs:
         run: python3 devx/check_dependency_pins.py
       - name: Check documented contributor commands
         run: python3 devx/check_contributor_commands.py
+      - name: Check duplicate top-level function definitions
+        run: python3 devx/check_duplicate_definitions.py
       - name: Install backend dependencies
         run: python3 -m pip install --requirement backend/requirements.txt
       - name: Verify manifest and digests
